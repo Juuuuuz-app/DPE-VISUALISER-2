@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light theming for cards and inputs */
+:root {
+  --ring: 59 130 246;
+}
+
+.text-muted-foreground { @apply text-slate-500; }
